@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+statsmodels
+numba
+arch
+arviz
+matplotlib
+joblib
+requests
+python-dotenv
+pytest
