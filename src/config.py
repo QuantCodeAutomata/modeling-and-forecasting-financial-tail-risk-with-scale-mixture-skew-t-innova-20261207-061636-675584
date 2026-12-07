@@ -45,10 +45,9 @@ N_OUT_SAMPLE = 1000  # out-of-sample observations m (Table 3)
 ROLL_N_ORIGINS_PAPER = 1000  # forecast origins (Section 5.1)
 ROLL_N_ORIGINS_RUN = 1000  # executed forecast origins
 ROLL_ITER_PAPER = None  # per-window MCMC settings are not specified in the paper
-ROLL_ITER_RUN = 10000  # executed MCMC iterations per window (warm-started)
+ROLL_ITER_RUN = 10000  # executed MCMC iterations per window (cold start each window)
 ROLL_BURN_RUN = 4000  # executed burn-in per window
 ROLL_THIN_RUN = 2  # executed thinning per window
-ROLL_FIRST_BURN_RUN = 10000  # burn-in of the first window (cold start)
 ROLL_FORECAST_SIMS = 20  # predictive draws of Z per posterior draw for the SKt ES; not specified in the paper
 ROLL_CACHE_DIR = "/tmp/tailrisk_rolling"  # forecast cache outside the repository
 
