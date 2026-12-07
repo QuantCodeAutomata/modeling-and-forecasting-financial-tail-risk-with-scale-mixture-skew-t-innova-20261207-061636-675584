@@ -54,9 +54,9 @@ ROLL_CACHE_DIR = "/tmp/tailrisk_rolling"  # forecast cache outside the repositor
 
 # ---------------------------------------------------------------- Experiment 2 (Section 5.4)
 EMP_FIFTH_ORIGIN_RETURN = -4.234  # realized r_{n+1} identifying the fifth out-of-sample forecast origin (Table 8)
-EMP_ITER_RUN = 30000  # MCMC iterations for Table 8; not specified in the paper
-EMP_BURN_RUN = 10000  # burn-in for Table 8; not specified in the paper
-EMP_THIN_RUN = 4  # thinning for Table 8; not specified in the paper
+EMP_ITER_RUN = 160000  # MCMC iterations for Table 8; not specified in the paper
+EMP_BURN_RUN = 40000  # burn-in for Table 8; not specified in the paper
+EMP_THIN_RUN = 20  # thinning for Table 8 (6,000 retained draws); not specified in the paper
 
 # ---------------------------------------------------------------- Experiment 4 (Eq. 20)
 PQS_LAMBDAS = [0.0, 0.5, 1.0, 2.0]  # penalty weights lambda
